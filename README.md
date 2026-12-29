@@ -16,6 +16,7 @@ single task-runner menu (`./ask.sh`). Nothing to build, nothing to install — P
 | NET   | 2  | Traceroute to a host |
 | NET   | 3  | Check common TCP ports on a host |
 | NET   | 4  | Port scan (nmap -sT if installed, else connect scan) |
+| NET   | 5  | List listening TCP/UDP sockets (`ss -tuln`, protocol + address) |
 | WEB   | 10 | HTTP response headers (`curl -sI`) |
 | WEB   | 11 | Cloudflare proxy check — public DNS + headers + IP-range verdict |
 | WEB   | 12 | TLS certificate info (subject, issuer, dates) |
@@ -26,7 +27,7 @@ single task-runner menu (`./ask.sh`). Nothing to build, nothing to install — P
 
 ## Requirements
 
-- `sh`, `curl`, `dig`, `python3`, `openssl`, `ping`, `traceroute` (optional for task 2)
+- `sh`, `curl`, `dig`, `python3`, `openssl`, `ping`, `traceroute` (optional for task 2), `ss` + `awk` (task 5)
 - Linux or macOS; Windows via a POSIX shell (e.g. WSL/Git Bash)
 
 ## Why
